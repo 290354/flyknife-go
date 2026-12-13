@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "E:\workbuddy\flyknife-go\flyknife\gui.py", line 540, in do_POST
+    self._route(path, body)
+    ~~~~~~~~~~~^^^^^^^^^^^^
+  File "E:\workbuddy\flyknife-go\flyknife\gui.py", line 575, in _route
+    app.sit.opponent_move(c1)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^
+  File "E:\workbuddy\flyknife-go\flyknife\advisor.py", line 98, in opponent_move
+    raise ValueError('现在不是对手的回合（当前 %s）'
+                     % ('黑' if self.gs.to_move == BLACK else '白'))
+ValueError: 现在不是对手的回合（当前 黑）
