@@ -1,0 +1,54 @@
+# ---- 数据与权重：不进仓库（体积大，可用脚本重建）----
+data/*.npz
+data/*.pt
+data/v*_s*.npz
+data/v2/
+data/nn1.npz
+data/_genv9_worker.py
+data/_gen_worker.py
+data/_duel_child.py
+
+# 保留：文本形式的实验记录（对打日志、标定结果、判定档）
+!data/*.log
+!data/*.json
+!data/calib.json
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+_venv/
+venv/
+
+# ---- 临时/草稿 ----
+_scratch/
+*.tmp
+*.bak
+gen_v3.py
+gen_v5.log
+gen_v6.log
+train_v4.bat
+
+# ---- 编辑器 / 系统 ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+data/_rules_notes.md
+
+# 会话转录（内部草稿，不进仓库）
+data/_rules_notes.md
+
+# 对打逐局明细（每局一个 json，由 duel_* 脚本生成）
+data/duel_*/
+data/*.pid
+data/*.err
+data/*.out
+data/*.pkl
+data/_*child.py
+data/_gen*_worker.py
+data/_*_child.py
+
+# 例外：交付用的最强权重（14MB，可直接人机对弈）
+!data/nn7_b10c128.pt
