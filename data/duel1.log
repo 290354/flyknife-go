@@ -1,0 +1,22 @@
+  game  0 seed=5000 NN=B -> HAND  B40.0 W47.5 (+7.5)  117手
+  game  1 seed=5001 NN=W -> HAND  B46.0 W41.5 (+4.5)  79手
+  game  2 seed=5002 NN=B -> HAND  B41.0 W46.5 (+5.5)  91手
+  game  3 seed=5003 NN=W -> NN    B28.0 W32.5 (+4.5)  50手
+  game  4 seed=5004 NN=B -> NN    B49.0 W37.5 (+11.5)  111手
+  game  5 seed=5005 NN=W -> HAND  B50.0 W37.5 (+12.5)  135手
+  game  6 seed=5006 NN=B -> HAND  B27.0 W47.5 (+20.5)  65手
+  game  7 seed=5007 NN=W -> NN    B36.0 W51.5 (+15.5)  80手
+  game  8 seed=5008 NN=B -> HAND  B40.0 W47.5 (+7.5)  135手
+  game  9 seed=5009 NN=W -> NN    B30.0 W33.5 (+3.5)  53手
+  game 10 seed=5010 NN=B -> HAND  B31.0 W53.5 (+22.5)  79手
+  game 11 seed=5011 NN=W -> HAND  B46.0 W27.5 (+18.5)  62手
+  game 12 seed=5012 NN=B -> NN    B35.0 W34.5 (+0.5)  55手
+  game 13 seed=5013 NN=W -> HAND  B28.0 W26.5 (+1.5)  44手
+  game 14 seed=5014 NN=B -> HAND  B18.0 W44.5 (+26.5)  57手
+  game 15 seed=5015 NN=W -> NN    B31.0 W45.5 (+14.5)  101手
+  game 16 seed=5016 NN=B -> HAND  B22.0 W36.5 (+14.5)  50手
+  game 17 seed=5017 NN=W -> NN    B37.0 W50.5 (+13.5)  86手
+  game 18 seed=5018 NN=B -> HAND  B29.0 W30.5 (+1.5)  49手
+  game 19 seed=5019 NN=W -> HAND  B46.0 W30.5 (+15.5)  64手
+
+NN 7 : 13 手写 (和 0) | NN 胜率 35.0% | 674s

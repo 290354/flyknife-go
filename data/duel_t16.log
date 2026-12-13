@@ -1,0 +1,7 @@
+  g 0 BAT=B -> SER   B38.0 W43.5  68返  [20s]
+  g 1 BAT=W -> BAT   B38.0 W48.5  110返  [59s]
+  g 2 BAT=B -> BAT   B81.0 W6.5  159返  [101s]
+  g 3 BAT=W -> SER   B81.0 W6.5  138返  [136s]
+  g 4 BAT=B -> SER   B39.0 W40.5  67返  [156s]
+  g 5 BAT=W -> SER   B61.0 W24.5  115返  [191s]
+  g 6 BAT=B -> SER   B41.0 W46.5  84返  [213s]

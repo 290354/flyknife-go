@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "E:\workbuddy\flyknife-go\flyknife\gui.py", line 540, in do_POST
+    self._route(path, body)
+    ~~~~~~~~~~~^^^^^^^^^^^^
+  File "E:\workbuddy\flyknife-go\flyknife\gui.py", line 579, in _route
+    app.sit.my_move_played(body.get('coord'))
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "E:\workbuddy\flyknife-go\flyknife\advisor.py", line 115, in my_move_played
+    raise ValueError('现在不是我的回合')
+ValueError: 现在不是我的回合
+Traceback (most recent call last):
+  File "E:\workbuddy\flyknife-go\flyknife\gui.py", line 540, in do_POST
+    self._route(path, body)
+    ~~~~~~~~~~~^^^^^^^^^^^^
+  File "E:\workbuddy\flyknife-go\flyknife\gui.py", line 579, in _route
+    app.sit.my_move_played(body.get('coord'))
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "E:\workbuddy\flyknife-go\flyknife\advisor.py", line 115, in my_move_played
+    raise ValueError('现在不是我的回合')
+ValueError: 现在不是我的回合

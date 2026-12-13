@@ -1,0 +1,39 @@
+### 实验 1：飞刀期望层 + 稳健性  (aware)  vs  关掉 (no-knife)
+  aware vs no-knife      game  0  A=B  d= -15.5
+  aware vs no-knife      game  1  A=W  d=  -2.5
+  aware vs no-knife      game  2  A=B  d= +10.5
+  aware vs no-knife      game  3  A=W  d=  -8.5
+  aware vs no-knife      game  4  A=B  d= -25.5
+  aware vs no-knife      game  5  A=W  d= -14.5
+  aware vs no-knife      game  6  A=B  d=  +2.5
+  aware vs no-knife      game  7  A=W  d=  -1.5
+  aware vs no-knife      game  8  A=B  d=  +6.5
+  aware vs no-knife      game  9  A=W  d=  -0.5
+  aware vs no-knife      game 10  A=B  d= +19.5
+  aware vs no-knife      game 11  A=W  d=  -1.5
+  aware vs no-knife      game 12  A=B  d=  +6.5
+  aware vs no-knife      game 13  A=W  d= +23.5
+  aware vs no-knife      game 14  A=B  d= +16.5
+  aware vs no-knife      game 15  A=W  d=  +9.5
+==============================================================
+aware vs no-knife : n=16  平均目差 +1.56  (sd 13.3, se 3.32)  A胜 8/16
+
+### 实验 2：稳健性修正单独消融  (aware vs aware-robust0)
+  aware vs no-robust     game  0  A=B  d= +12.5
+  aware vs no-robust     game  1  A=W  d= +27.5
+  aware vs no-robust     game  2  A=B  d=  +6.5
+  aware vs no-robust     game  3  A=W  d= +13.5
+  aware vs no-robust     game  4  A=B  d= -12.5
+  aware vs no-robust     game  5  A=W  d= +14.5
+  aware vs no-robust     game  6  A=B  d= +10.5
+  aware vs no-robust     game  7  A=W  d= -14.5
+  aware vs no-robust     game  8  A=B  d=  +8.5
+  aware vs no-robust     game  9  A=W  d=  -1.5
+  aware vs no-robust     game 10  A=B  d=  +1.5
+  aware vs no-robust     game 11  A=W  d= +22.5
+  aware vs no-robust     game 12  A=B  d= +12.5
+  aware vs no-robust     game 13  A=W  d=  +1.5
+  aware vs no-robust     game 14  A=B  d=  +2.5
+  aware vs no-robust     game 15  A=W  d=  -4.5
+==============================================================
+aware vs no-robust : n=16  平均目差 +6.31  (sd 11.4, se 2.85)  A胜 12/16

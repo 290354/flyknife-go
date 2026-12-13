@@ -1,0 +1,59 @@
+[
+  {
+    "gen": 1,
+    "train": {
+      "games": 8,
+      "seconds": 36.268541400000686,
+      "black_win": 4,
+      "white_win": 4,
+      "draw": 0,
+      "avg_moves": 81.875,
+      "avg_diff": 10.0
+    },
+    "eval": {
+      "win": 1,
+      "loss": 3,
+      "draw": 0,
+      "winrate": 0.25
+    },
+    "accepted": false
+  },
+  {
+    "gen": 2,
+    "train": {
+      "games": 8,
+      "seconds": 34.32228350000514,
+      "black_win": 2,
+      "white_win": 6,
+      "draw": 0,
+      "avg_moves": 83.875,
+      "avg_diff": 12.0
+    },
+    "eval": {
+      "win": 3,
+      "loss": 1,
+      "draw": 0,
+      "winrate": 0.75
+    },
+    "accepted": true
+  },
+  {
+    "gen": 3,
+    "train": {
+      "games": 8,
+      "seconds": 34.49547709999024,
+      "black_win": 4,
+      "white_win": 4,
+      "draw": 0,
+      "avg_moves": 85.125,
+      "avg_diff": 12.375
+    },
+    "eval": {
+      "win": 2,
+      "loss": 2,
+      "draw": 0,
+      "winrate": 0.5
+    },
+    "accepted": false
+  }
+]

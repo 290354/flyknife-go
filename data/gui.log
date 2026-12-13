@@ -1,0 +1,6 @@
+
+===== 12-13 06:05:15  E:\workbuddy\_venv\Scripts\python.exe -m flyknife.gui --port 8771 --net data/v2_b10c128.pt --playouts 400 --no-browser
+飞刀围棋 GUI 已启动：http://127.0.0.1:8771
+AI: NN | 每手 400 playouts
+网络权重: data/v2_b10c128.pt
+按 Ctrl+C 退出

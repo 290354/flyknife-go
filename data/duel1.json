@@ -1,0 +1,167 @@
+{
+  "win_nn": 7,
+  "win_hand": 13,
+  "draw": 0,
+  "rows": [
+    {
+      "game": 0,
+      "seed": 5000,
+      "nn_black": true,
+      "winner": "HAND",
+      "diff": 7.5,
+      "moves": 117
+    },
+    {
+      "game": 1,
+      "seed": 5001,
+      "nn_black": false,
+      "winner": "HAND",
+      "diff": 4.5,
+      "moves": 79
+    },
+    {
+      "game": 2,
+      "seed": 5002,
+      "nn_black": true,
+      "winner": "HAND",
+      "diff": 5.5,
+      "moves": 91
+    },
+    {
+      "game": 3,
+      "seed": 5003,
+      "nn_black": false,
+      "winner": "NN",
+      "diff": 4.5,
+      "moves": 50
+    },
+    {
+      "game": 4,
+      "seed": 5004,
+      "nn_black": true,
+      "winner": "NN",
+      "diff": 11.5,
+      "moves": 111
+    },
+    {
+      "game": 5,
+      "seed": 5005,
+      "nn_black": false,
+      "winner": "HAND",
+      "diff": 12.5,
+      "moves": 135
+    },
+    {
+      "game": 6,
+      "seed": 5006,
+      "nn_black": true,
+      "winner": "HAND",
+      "diff": 20.5,
+      "moves": 65
+    },
+    {
+      "game": 7,
+      "seed": 5007,
+      "nn_black": false,
+      "winner": "NN",
+      "diff": 15.5,
+      "moves": 80
+    },
+    {
+      "game": 8,
+      "seed": 5008,
+      "nn_black": true,
+      "winner": "HAND",
+      "diff": 7.5,
+      "moves": 135
+    },
+    {
+      "game": 9,
+      "seed": 5009,
+      "nn_black": false,
+      "winner": "NN",
+      "diff": 3.5,
+      "moves": 53
+    },
+    {
+      "game": 10,
+      "seed": 5010,
+      "nn_black": true,
+      "winner": "HAND",
+      "diff": 22.5,
+      "moves": 79
+    },
+    {
+      "game": 11,
+      "seed": 5011,
+      "nn_black": false,
+      "winner": "HAND",
+      "diff": 18.5,
+      "moves": 62
+    },
+    {
+      "game": 12,
+      "seed": 5012,
+      "nn_black": true,
+      "winner": "NN",
+      "diff": 0.5,
+      "moves": 55
+    },
+    {
+      "game": 13,
+      "seed": 5013,
+      "nn_black": false,
+      "winner": "HAND",
+      "diff": 1.5,
+      "moves": 44
+    },
+    {
+      "game": 14,
+      "seed": 5014,
+      "nn_black": true,
+      "winner": "HAND",
+      "diff": 26.5,
+      "moves": 57
+    },
+    {
+      "game": 15,
+      "seed": 5015,
+      "nn_black": false,
+      "winner": "NN",
+      "diff": 14.5,
+      "moves": 101
+    },
+    {
+      "game": 16,
+      "seed": 5016,
+      "nn_black": true,
+      "winner": "HAND",
+      "diff": 14.5,
+      "moves": 50
+    },
+    {
+      "game": 17,
+      "seed": 5017,
+      "nn_black": false,
+      "winner": "NN",
+      "diff": 13.5,
+      "moves": 86
+    },
+    {
+      "game": 18,
+      "seed": 5018,
+      "nn_black": true,
+      "winner": "HAND",
+      "diff": 1.5,
+      "moves": 49
+    },
+    {
+      "game": 19,
+      "seed": 5019,
+      "nn_black": false,
+      "winner": "HAND",
+      "diff": 15.5,
+      "moves": 64
+    }
+  ]
+}

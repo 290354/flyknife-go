@@ -1,0 +1,11 @@
+  g 0 NN=B -> HW    B39.0 W48.5  88返  [6s]
+  g 1 NN=W -> HW    B46.0 W41.5  231返  [28s]
+  g 2 NN=B -> NN    B62.0 W25.5  85返  [34s]
+  g 3 NN=W -> HW    B45.0 W42.5  196返  [52s]
+  g 4 NN=B -> NN    B81.0 W6.5  166返  [66s]
+  g 5 NN=W -> HW    B45.0 W42.5  132返  [78s]
+  g 6 NN=B -> NN    B62.0 W25.5  95返  [88s]
+  g 7 NN=W -> HW    B50.0 W37.5  88返  [95s]
+  g 8 NN=B -> NN    B81.0 W6.5  191返  [111s]
+  g 9 NN=W -> NN    B41.0 W46.5  110返  [119s]
+nnvh  pl=120  NN 5 : 5 HW (draw 0)  NN winrate 50.0%  119s

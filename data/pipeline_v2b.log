@@ -1,0 +1,13 @@
+[12-13 05:32:35] === A 合并 v2（549 局）
+[12-13 05:32:35] 合并已是最新：E:\workbuddy\flyknife-go\data\v2.npz
+[12-13 05:32:35] === B 训练 v2
+[12-13 05:32:35] $ E:\workbuddy\_venv\Scripts\python.exe -m flyknife.nntrain --data E:\workbuddy\flyknife-go\data\v2.npz --out E:\workbuddy\flyknife-go\data\v2_b10c128.pt --epochs 40 --batch 256 --blocks 10 --channels 128 --device cuda --log-every 200
+
+===== 12-13 05:57:15  E:\workbuddy\_venv\Scripts\python.exe tools/pipeline_v2b.py --v3-min 300 --games 40
+[12-13 05:57:15] === A 合并 v2（549 局）
+[12-13 05:57:15] 合并已是最新：E:\workbuddy\flyknife-go\data\v2.npz
+[12-13 05:57:15] === B 训练 v2
+[12-13 05:57:15] 权重已存在，跳过训练：E:\workbuddy\flyknife-go\data\v2_b10c128.pt
+[12-13 05:57:15] === C 对打 v2 vs nn1
+[12-13 05:57:15] $ E:\workbuddy\_venv\Scripts\python.exe tools/duel_nn_mp.py --a data/v2_b10c128.pt --b data/nn1_b10c128.pt --games 40 --playouts 200 --procs 4 --tag nn1vnn2
+[12-13 05:57:15] $ E:\workbuddy\_venv\Scripts\python.exe tools/duel_nn_mp.py --a data/v2_b10c128.pt --b data/nn1_b10c128.pt --games 40 --playouts 200 --procs 4 --tag nn1vnn2

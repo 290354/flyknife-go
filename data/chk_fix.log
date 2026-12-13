@@ -1,0 +1,10 @@
+
+===== 12-13 08:48:08  ../_venv/Scripts/python.exe _scratch/check_fix_quality.py
+seed 60003  moves  94  n=103  max|score|  60.0  mean|score|  60.0
+seed 60004  moves  97  n=102  max|score|  34.0  mean|score|  34.0
+seed 60005  moves  79  n= 83  max|score|  42.0  mean|score|  42.0
+seed 60006  moves  81  n= 83  max|score|  60.0  mean|score|  60.0
+seed 60007  moves  91  n= 93  max|score|  39.0  mean|score|  39.0
+seed 60008  moves  81  n= 87  max|score|  60.0  mean|score|  60.0
+seed 60009  moves  82  n= 84  max|score|  42.0  mean|score|  42.0
+seed 60010  moves  69  n= 72  max|score|  30.0  mean|score|  30.0

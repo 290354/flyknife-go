@@ -1,0 +1,162 @@
+数据 162499 样本 -> 训练 154375 / 验证 8124
+设备 cuda | 参数量 3.65M
+  step 200/24120 | loss 3.771 (p 1.976 v 0.659 s 8.06) | lr 2.0e-03
+  step 400/24120 | loss 3.506 (p 1.754 v 0.640 s 7.92) | lr 2.0e-03
+  step 600/24120 | loss 3.388 (p 1.661 v 0.629 s 7.84) | lr 2.0e-03
+epoch 1/40 | train loss 3.386 | val top1 63.6% ce 1.489 mse 0.6304 scoreMAE 7.73 | 35s
+  step 800/24120 | loss 3.091 (p 1.443 v 0.598 s 7.51) | lr 2.0e-03
+  step 1000/24120 | loss 3.071 (p 1.428 v 0.594 s 7.52) | lr 2.0e-03
+  step 1200/24120 | loss 3.051 (p 1.417 v 0.590 s 7.50) | lr 2.0e-03
+epoch 2/40 | train loss 3.052 | val top1 64.1% ce 1.469 mse 0.5809 scoreMAE 7.40 | 69s
+  step 1400/24120 | loss 2.987 (p 1.381 v 0.577 s 7.41) | lr 2.0e-03
+  step 1600/24120 | loss 2.974 (p 1.371 v 0.575 s 7.41) | lr 2.0e-03
+  step 1800/24120 | loss 2.959 (p 1.365 v 0.571 s 7.38) | lr 2.0e-03
+epoch 3/40 | train loss 2.959 | val top1 69.2% ce 1.360 mse 0.5703 scoreMAE 7.38 | 103s
+  step 2000/24120 | loss 2.895 (p 1.333 v 0.555 s 7.29) | lr 2.0e-03
+  step 2200/24120 | loss 2.891 (p 1.335 v 0.553 s 7.26) | lr 2.0e-03
+  step 2400/24120 | loss 2.878 (p 1.332 v 0.549 s 7.23) | lr 2.0e-03
+epoch 4/40 | train loss 2.877 | val top1 68.8% ce 1.366 mse 0.5456 scoreMAE 7.24 | 137s
+  step 2600/24120 | loss 2.831 (p 1.319 v 0.533 s 7.13) | lr 2.0e-03
+  step 2800/24120 | loss 2.823 (p 1.314 v 0.531 s 7.12) | lr 1.9e-03
+  step 3000/24120 | loss 2.808 (p 1.312 v 0.525 s 7.08) | lr 1.9e-03
+epoch 5/40 | train loss 2.808 | val top1 70.7% ce 1.328 mse 0.5342 scoreMAE 7.19 | 186s
+  step 3200/24120 | loss 2.746 (p 1.298 v 0.499 s 6.99) | lr 1.9e-03
+  step 3400/24120 | loss 2.741 (p 1.300 v 0.497 s 6.95) | lr 1.9e-03
+  step 3600/24120 | loss 2.729 (p 1.296 v 0.495 s 6.91) | lr 1.9e-03
+epoch 6/40 | train loss 2.727 | val top1 70.3% ce 1.296 mse 0.4948 scoreMAE 6.92 | 230s
+  step 3800/24120 | loss 2.672 (p 1.288 v 0.472 s 6.77) | lr 1.9e-03
+  step 4000/24120 | loss 2.651 (p 1.283 v 0.464 s 6.72) | lr 1.9e-03
+  step 4200/24120 | loss 2.642 (p 1.282 v 0.460 s 6.70) | lr 1.9e-03
+epoch 7/40 | train loss 2.642 | val top1 71.2% ce 1.281 mse 0.4828 scoreMAE 6.88 | 264s
+  step 4400/24120 | loss 2.570 (p 1.268 v 0.432 s 6.55) | lr 1.9e-03
+  step 4600/24120 | loss 2.559 (p 1.270 v 0.426 s 6.51) | lr 1.8e-03
+  step 4800/24120 | loss 2.547 (p 1.268 v 0.421 s 6.48) | lr 1.8e-03
+epoch 8/40 | train loss 2.547 | val top1 71.6% ce 1.268 mse 0.4346 scoreMAE 6.54 | 298s
+  step 5000/24120 | loss 2.481 (p 1.259 v 0.393 s 6.32) | lr 1.8e-03
+  step 5200/24120 | loss 2.471 (p 1.256 v 0.391 s 6.29) | lr 1.8e-03
+  step 5400/24120 | loss 2.461 (p 1.256 v 0.386 s 6.25) | lr 1.8e-03
+epoch 9/40 | train loss 2.461 | val top1 71.9% ce 1.262 mse 0.3897 scoreMAE 6.32 | 332s
+  step 5600/24120 | loss 2.392 (p 1.247 v 0.360 s 6.05) | lr 1.8e-03
+  step 5800/24120 | loss 2.388 (p 1.250 v 0.356 s 6.04) | lr 1.7e-03
+  step 6000/24120 | loss 2.374 (p 1.247 v 0.351 s 6.01) | lr 1.7e-03
+epoch 10/40 | train loss 2.373 | val top1 71.7% ce 1.254 mse 0.3601 scoreMAE 6.07 | 366s
+  step 6200/24120 | loss 2.302 (p 1.232 v 0.324 s 5.84) | lr 1.7e-03
+  step 6400/24120 | loss 2.305 (p 1.237 v 0.325 s 5.81) | lr 1.7e-03
+  step 6600/24120 | loss 2.296 (p 1.238 v 0.320 s 5.77) | lr 1.7e-03
+epoch 11/40 | train loss 2.292 | val top1 72.5% ce 1.241 mse 0.3313 scoreMAE 5.92 | 400s
+  step 6800/24120 | loss 2.239 (p 1.239 v 0.295 s 5.58) | lr 1.6e-03
+  step 7000/24120 | loss 2.229 (p 1.230 v 0.294 s 5.58) | lr 1.6e-03
+  step 7200/24120 | loss 2.217 (p 1.227 v 0.290 s 5.54) | lr 1.6e-03
+epoch 12/40 | train loss 2.215 | val top1 71.9% ce 1.238 mse 0.2984 scoreMAE 5.69 | 434s
+  step 7400/24120 | loss 2.169 (p 1.224 v 0.271 s 5.39) | lr 1.6e-03
+  step 7600/24120 | loss 2.156 (p 1.220 v 0.268 s 5.34) | lr 1.6e-03
+  step 7800/24120 | loss 2.151 (p 1.220 v 0.266 s 5.32) | lr 1.5e-03
+epoch 13/40 | train loss 2.148 | val top1 73.1% ce 1.226 mse 0.2606 scoreMAE 5.38 | 468s
+  step 8000/24120 | loss 2.086 (p 1.204 v 0.244 s 5.16) | lr 1.5e-03
+  step 8200/24120 | loss 2.085 (p 1.207 v 0.245 s 5.12) | lr 1.5e-03
+  step 8400/24120 | loss 2.088 (p 1.210 v 0.245 s 5.12) | lr 1.5e-03
+epoch 14/40 | train loss 2.086 | val top1 73.2% ce 1.219 mse 0.2574 scoreMAE 5.23 | 502s
+  step 8600/24120 | loss 2.020 (p 1.198 v 0.223 s 4.88) | lr 1.5e-03
+  step 8800/24120 | loss 2.027 (p 1.200 v 0.226 s 4.89) | lr 1.4e-03
+  step 9000/24120 | loss 2.028 (p 1.200 v 0.225 s 4.90) | lr 1.4e-03
+epoch 15/40 | train loss 2.027 | val top1 73.9% ce 1.212 mse 0.2440 scoreMAE 5.05 | 536s
+  step 9200/24120 | loss 1.985 (p 1.188 v 0.212 s 4.79) | lr 1.4e-03
+  step 9400/24120 | loss 1.989 (p 1.194 v 0.212 s 4.77) | lr 1.4e-03
+  step 9600/24120 | loss 1.984 (p 1.194 v 0.211 s 4.73) | lr 1.3e-03
+epoch 16/40 | train loss 1.982 | val top1 73.7% ce 1.215 mse 0.2245 scoreMAE 4.93 | 570s
+  step 9800/24120 | loss 1.941 (p 1.189 v 0.197 s 4.57) | lr 1.3e-03
+  step 10000/24120 | loss 1.940 (p 1.184 v 0.199 s 4.58) | lr 1.3e-03
+  step 10200/24120 | loss 1.937 (p 1.186 v 0.197 s 4.56) | lr 1.3e-03
+epoch 17/40 | train loss 1.936 | val top1 74.4% ce 1.205 mse 0.2185 scoreMAE 4.80 | 604s
+  step 10400/24120 | loss 1.890 (p 1.170 v 0.187 s 4.39) | lr 1.2e-03
+  step 10600/24120 | loss 1.897 (p 1.175 v 0.187 s 4.41) | lr 1.2e-03
+  step 10800/24120 | loss 1.894 (p 1.176 v 0.187 s 4.38) | lr 1.2e-03
+epoch 18/40 | train loss 1.895 | val top1 74.3% ce 1.201 mse 0.2025 scoreMAE 4.59 | 638s
+  step 11000/24120 | loss 1.866 (p 1.168 v 0.180 s 4.28) | lr 1.2e-03
+  step 11200/24120 | loss 1.862 (p 1.171 v 0.178 s 4.24) | lr 1.1e-03
+  step 11400/24120 | loss 1.854 (p 1.170 v 0.176 s 4.21) | lr 1.1e-03
+epoch 19/40 | train loss 1.855 | val top1 74.0% ce 1.199 mse 0.1907 scoreMAE 4.47 | 673s
+  step 11600/24120 | loss 1.833 (p 1.166 v 0.169 s 4.13) | lr 1.1e-03
+  step 11800/24120 | loss 1.827 (p 1.164 v 0.168 s 4.11) | lr 1.0e-03
+  step 12000/24120 | loss 1.823 (p 1.165 v 0.166 s 4.09) | lr 1.0e-03
+epoch 20/40 | train loss 1.820 | val top1 73.9% ce 1.194 mse 0.1780 scoreMAE 4.31 | 707s
+  step 12200/24120 | loss 1.788 (p 1.155 v 0.158 s 3.95) | lr 9.9e-04
+  step 12400/24120 | loss 1.791 (p 1.158 v 0.159 s 3.95) | lr 9.7e-04
+  step 12600/24120 | loss 1.789 (p 1.157 v 0.158 s 3.95) | lr 9.4e-04
+epoch 21/40 | train loss 1.790 | val top1 74.4% ce 1.189 mse 0.1789 scoreMAE 4.18 | 741s
+  step 12800/24120 | loss 1.761 (p 1.156 v 0.148 s 3.83) | lr 9.2e-04
+  step 13000/24120 | loss 1.759 (p 1.152 v 0.150 s 3.82) | lr 8.9e-04
+  step 13200/24120 | loss 1.757 (p 1.150 v 0.151 s 3.81) | lr 8.6e-04
+epoch 22/40 | train loss 1.757 | val top1 75.4% ce 1.181 mse 0.1733 scoreMAE 4.14 | 775s
+  step 13400/24120 | loss 1.727 (p 1.140 v 0.144 s 3.71) | lr 8.4e-04
+  step 13600/24120 | loss 1.735 (p 1.144 v 0.146 s 3.72) | lr 8.1e-04
+  step 13800/24120 | loss 1.732 (p 1.145 v 0.145 s 3.70) | lr 7.9e-04
+epoch 23/40 | train loss 1.730 | val top1 75.2% ce 1.178 mse 0.1631 scoreMAE 3.96 | 809s
+  step 14000/24120 | loss 1.695 (p 1.131 v 0.138 s 3.58) | lr 7.6e-04
+  step 14200/24120 | loss 1.697 (p 1.135 v 0.137 s 3.57) | lr 7.4e-04
+  step 14400/24120 | loss 1.703 (p 1.138 v 0.138 s 3.58) | lr 7.1e-04
+epoch 24/40 | train loss 1.702 | val top1 75.3% ce 1.170 mse 0.1586 scoreMAE 3.90 | 843s
+  step 14600/24120 | loss 1.681 (p 1.137 v 0.133 s 3.45) | lr 6.8e-04
+  step 14800/24120 | loss 1.679 (p 1.133 v 0.133 s 3.47) | lr 6.6e-04
+  step 15000/24120 | loss 1.677 (p 1.133 v 0.133 s 3.45) | lr 6.4e-04
+epoch 25/40 | train loss 1.674 | val top1 75.4% ce 1.170 mse 0.1500 scoreMAE 3.78 | 878s
+  step 15200/24120 | loss 1.655 (p 1.123 v 0.129 s 3.39) | lr 6.1e-04
+  step 15400/24120 | loss 1.658 (p 1.125 v 0.129 s 3.39) | lr 5.9e-04
+  step 15600/24120 | loss 1.653 (p 1.124 v 0.128 s 3.37) | lr 5.6e-04
+epoch 26/40 | train loss 1.653 | val top1 75.5% ce 1.164 mse 0.1461 scoreMAE 3.65 | 912s
+  step 15800/24120 | loss 1.636 (p 1.119 v 0.124 s 3.31) | lr 5.4e-04
+  step 16000/24120 | loss 1.633 (p 1.119 v 0.123 s 3.29) | lr 5.2e-04
+  step 16200/24120 | loss 1.630 (p 1.118 v 0.123 s 3.28) | lr 4.9e-04
+epoch 27/40 | train loss 1.631 | val top1 75.4% ce 1.163 mse 0.1419 scoreMAE 3.54 | 946s
+  step 16400/24120 | loss 1.609 (p 1.108 v 0.120 s 3.21) | lr 4.7e-04
+  step 16600/24120 | loss 1.608 (p 1.110 v 0.120 s 3.19) | lr 4.5e-04
+  step 16800/24120 | loss 1.609 (p 1.113 v 0.119 s 3.18) | lr 4.3e-04
+epoch 28/40 | train loss 1.605 | val top1 75.3% ce 1.155 mse 0.1413 scoreMAE 3.54 | 980s
+  step 17000/24120 | loss 1.597 (p 1.114 v 0.114 s 3.12) | lr 4.1e-04
+  step 17200/24120 | loss 1.590 (p 1.108 v 0.115 s 3.10) | lr 3.9e-04
+  step 17400/24120 | loss 1.591 (p 1.108 v 0.115 s 3.10) | lr 3.6e-04
+epoch 29/40 | train loss 1.591 | val top1 75.1% ce 1.160 mse 0.1378 scoreMAE 3.44 | 1014s
+  step 17600/24120 | loss 1.585 (p 1.108 v 0.113 s 3.07) | lr 3.4e-04
+  step 17800/24120 | loss 1.583 (p 1.107 v 0.113 s 3.06) | lr 3.3e-04
+  step 18000/24120 | loss 1.577 (p 1.105 v 0.113 s 3.03) | lr 3.1e-04
+epoch 30/40 | train loss 1.575 | val top1 75.3% ce 1.158 mse 0.1312 scoreMAE 3.37 | 1048s
+  step 18200/24120 | loss 1.553 (p 1.100 v 0.106 s 2.95) | lr 2.9e-04
+  step 18400/24120 | loss 1.550 (p 1.093 v 0.108 s 2.95) | lr 2.7e-04
+  step 18600/24120 | loss 1.551 (p 1.097 v 0.107 s 2.94) | lr 2.5e-04
+epoch 31/40 | train loss 1.552 | val top1 75.9% ce 1.154 mse 0.1299 scoreMAE 3.31 | 1082s
+  step 18800/24120 | loss 1.530 (p 1.089 v 0.100 s 2.90) | lr 2.3e-04
+  step 19000/24120 | loss 1.539 (p 1.092 v 0.105 s 2.90) | lr 2.2e-04
+  step 19200/24120 | loss 1.540 (p 1.093 v 0.106 s 2.89) | lr 2.0e-04
+epoch 32/40 | train loss 1.541 | val top1 75.6% ce 1.152 mse 0.1285 scoreMAE 3.28 | 1116s
+  step 19400/24120 | loss 1.533 (p 1.093 v 0.104 s 2.84) | lr 1.9e-04
+  step 19600/24120 | loss 1.530 (p 1.087 v 0.105 s 2.85) | lr 1.7e-04
+  step 19800/24120 | loss 1.529 (p 1.089 v 0.104 s 2.84) | lr 1.6e-04
+epoch 33/40 | train loss 1.529 | val top1 76.2% ce 1.150 mse 0.1260 scoreMAE 3.23 | 1151s
+  step 20000/24120 | loss 1.520 (p 1.086 v 0.102 s 2.81) | lr 1.4e-04
+  step 20200/24120 | loss 1.523 (p 1.088 v 0.103 s 2.80) | lr 1.3e-04
+  step 20400/24120 | loss 1.522 (p 1.089 v 0.103 s 2.80) | lr 1.2e-04
+epoch 34/40 | train loss 1.520 | val top1 76.7% ce 1.147 mse 0.1247 scoreMAE 3.20 | 1185s
+  step 20600/24120 | loss 1.513 (p 1.085 v 0.101 s 2.75) | lr 1.0e-04
+  step 20800/24120 | loss 1.508 (p 1.085 v 0.099 s 2.74) | lr 9.4e-05
+  step 21000/24120 | loss 1.508 (p 1.084 v 0.100 s 2.74) | lr 8.3e-05
+epoch 35/40 | train loss 1.509 | val top1 75.7% ce 1.147 mse 0.1233 scoreMAE 3.17 | 1219s
+  step 21200/24120 | loss 1.498 (p 1.089 v 0.096 s 2.66) | lr 7.3e-05
+  step 21400/24120 | loss 1.509 (p 1.085 v 0.100 s 2.75) | lr 6.3e-05
+  step 21600/24120 | loss 1.506 (p 1.083 v 0.100 s 2.74) | lr 5.4e-05
+epoch 36/40 | train loss 1.504 | val top1 75.9% ce 1.146 mse 0.1224 scoreMAE 3.16 | 1253s
+  step 21800/24120 | loss 1.493 (p 1.073 v 0.099 s 2.72) | lr 4.6e-05
+  step 22000/24120 | loss 1.494 (p 1.074 v 0.099 s 2.72) | lr 3.9e-05
+  step 22200/24120 | loss 1.495 (p 1.077 v 0.098 s 2.71) | lr 3.2e-05
+epoch 37/40 | train loss 1.497 | val top1 76.8% ce 1.147 mse 0.1224 scoreMAE 3.16 | 1287s
+  step 22400/24120 | loss 1.501 (p 1.086 v 0.096 s 2.71) | lr 2.5e-05
+  step 22600/24120 | loss 1.495 (p 1.080 v 0.097 s 2.70) | lr 2.0e-05
+  step 22800/24120 | loss 1.498 (p 1.081 v 0.097 s 2.71) | lr 1.5e-05
+epoch 38/40 | train loss 1.495 | val top1 76.6% ce 1.146 mse 0.1222 scoreMAE 3.15 | 1321s
+  step 23000/24120 | loss 1.497 (p 1.082 v 0.097 s 2.69) | lr 1.1e-05
+  step 23200/24120 | loss 1.500 (p 1.084 v 0.098 s 2.69) | lr 7.3e-06
+  step 23400/24120 | loss 1.497 (p 1.082 v 0.098 s 2.69) | lr 4.5e-06
+epoch 39/40 | train loss 1.493 | val top1 76.7% ce 1.147 mse 0.1218 scoreMAE 3.15 | 1355s
+  step 23600/24120 | loss 1.493 (p 1.078 v 0.098 s 2.69) | lr 2.3e-06
+  step 23800/24120 | loss 1.497 (p 1.079 v 0.099 s 2.69) | lr 8.8e-07
+  step 24000/24120 | loss 1.496 (p 1.079 v 0.098 s 2.69) | lr 1.2e-07
+epoch 40/40 | train loss 1.492 | val top1 76.6% ce 1.146 mse 0.1216 scoreMAE 3.14 | 1389s

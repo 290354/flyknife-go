@@ -1,0 +1,117 @@
+
+===== 12-13 09:57:52  ../_venv/Scripts/python.exe -m flyknife.nntrain --data data/v9_train.npz --out data/nn11_b14c160.pt --epochs 45 --batch 256 --lr 8e-4 --blocks 14 --channels 160
+数据 20710 样本 -> 训练 19675 / 验证 1035
+设备 cuda | 参数量 7.17M
+  step 50/3420 | loss 5.438 (p 3.613 v 0.829 s 2.33) | lr 2.4e-04
+epoch 1/45 | train loss 5.105 | val top1 33.7% ce 2.942 mse 0.7497 scoreMAE 22.30 | 21s
+  step 100/3420 | loss 4.366 (p 2.911 v 0.748 s 1.33) | lr 4.7e-04
+  step 150/3420 | loss 4.297 (p 2.873 v 0.730 s 1.32) | lr 7.1e-04
+epoch 2/45 | train loss 4.295 | val top1 35.5% ce 2.885 mse 0.7223 scoreMAE 19.95 | 40s
+  step 200/3420 | loss 4.175 (p 2.829 v 0.684 s 1.28) | lr 8.0e-04
+epoch 3/45 | train loss 4.167 | val top1 39.1% ce 2.824 mse 0.6990 scoreMAE 19.30 | 59s
+  step 250/3420 | loss 4.087 (p 2.812 v 0.644 s 1.24) | lr 8.0e-04
+  step 300/3420 | loss 4.067 (p 2.814 v 0.628 s 1.24) | lr 8.0e-04
+epoch 4/45 | train loss 4.060 | val top1 38.7% ce 2.819 mse 0.6594 scoreMAE 19.71 | 78s
+  step 350/3420 | loss 3.942 (p 2.797 v 0.563 s 1.20) | lr 7.9e-04
+epoch 5/45 | train loss 3.923 | val top1 42.8% ce 2.809 mse 0.5206 scoreMAE 16.24 | 98s
+  step 400/3420 | loss 3.824 (p 2.794 v 0.498 s 1.13) | lr 7.9e-04
+  step 450/3420 | loss 3.808 (p 2.792 v 0.488 s 1.13) | lr 7.9e-04
+epoch 6/45 | train loss 3.807 | val top1 39.6% ce 2.806 mse 0.4713 scoreMAE 13.85 | 118s
+  step 500/3420 | loss 3.704 (p 2.783 v 0.432 s 1.09) | lr 7.8e-04
+epoch 7/45 | train loss 3.714 | val top1 39.6% ce 2.812 mse 0.5143 scoreMAE 14.03 | 137s
+  step 550/3420 | loss 3.648 (p 2.785 v 0.399 s 1.06) | lr 7.7e-04
+  step 600/3420 | loss 3.609 (p 2.777 v 0.382 s 1.04) | lr 7.7e-04
+epoch 8/45 | train loss 3.611 | val top1 42.6% ce 2.796 mse 0.4741 scoreMAE 13.20 | 156s
+  step 650/3420 | loss 3.575 (p 2.782 v 0.358 s 1.02) | lr 7.6e-04
+epoch 9/45 | train loss 3.557 | val top1 41.4% ce 2.783 mse 0.3331 scoreMAE 10.16 | 176s
+  step 700/3420 | loss 3.510 (p 2.769 v 0.328 s 0.99) | lr 7.5e-04
+  step 750/3420 | loss 3.476 (p 2.771 v 0.307 s 0.97) | lr 7.4e-04
+epoch 10/45 | train loss 3.472 | val top1 42.0% ce 2.782 mse 0.2831 scoreMAE 9.05 | 195s
+  step 800/3420 | loss 3.434 (p 2.765 v 0.288 s 0.95) | lr 7.3e-04
+epoch 11/45 | train loss 3.417 | val top1 44.3% ce 2.771 mse 0.2467 scoreMAE 8.36 | 214s
+  step 850/3420 | loss 3.432 (p 2.767 v 0.285 s 0.95) | lr 7.2e-04
+  step 900/3420 | loss 3.414 (p 2.764 v 0.277 s 0.94) | lr 7.0e-04
+epoch 12/45 | train loss 3.409 | val top1 42.5% ce 2.770 mse 0.2947 scoreMAE 8.97 | 233s
+  step 950/3420 | loss 3.340 (p 2.756 v 0.237 s 0.91) | lr 6.9e-04
+epoch 13/45 | train loss 3.343 | val top1 44.7% ce 2.770 mse 0.2566 scoreMAE 7.40 | 252s
+  step 1000/3420 | loss 3.384 (p 2.766 v 0.258 s 0.93) | lr 6.8e-04
+  step 1050/3420 | loss 3.328 (p 2.757 v 0.230 s 0.90) | lr 6.6e-04
+epoch 14/45 | train loss 3.321 | val top1 44.2% ce 2.767 mse 0.2791 scoreMAE 8.41 | 272s
+  step 1100/3420 | loss 3.308 (p 2.751 v 0.223 s 0.89) | lr 6.5e-04
+epoch 15/45 | train loss 3.295 | val top1 42.9% ce 2.768 mse 0.2376 scoreMAE 7.03 | 291s
+  step 1150/3420 | loss 3.281 (p 2.753 v 0.206 s 0.88) | lr 6.3e-04
+  step 1200/3420 | loss 3.261 (p 2.750 v 0.195 s 0.87) | lr 6.2e-04
+epoch 16/45 | train loss 3.255 | val top1 47.1% ce 2.760 mse 0.2251 scoreMAE 6.54 | 310s
+  step 1250/3420 | loss 3.260 (p 2.757 v 0.191 s 0.86) | lr 6.0e-04
+epoch 17/45 | train loss 3.259 | val top1 41.5% ce 2.759 mse 0.2451 scoreMAE 7.21 | 329s
+  step 1300/3420 | loss 3.198 (p 2.733 v 0.170 s 0.84) | lr 5.8e-04
+  step 1350/3420 | loss 3.214 (p 2.744 v 0.172 s 0.85) | lr 5.7e-04
+epoch 18/45 | train loss 3.221 | val top1 44.1% ce 2.755 mse 0.2061 scoreMAE 6.30 | 348s
+  step 1400/3420 | loss 3.191 (p 2.739 v 0.162 s 0.84) | lr 5.5e-04
+epoch 19/45 | train loss 3.207 | val top1 43.7% ce 2.756 mse 0.1809 scoreMAE 5.52 | 368s
+  step 1450/3420 | loss 3.190 (p 2.729 v 0.167 s 0.84) | lr 5.3e-04
+  step 1500/3420 | loss 3.206 (p 2.744 v 0.168 s 0.84) | lr 5.1e-04
+epoch 20/45 | train loss 3.202 | val top1 43.3% ce 2.753 mse 0.1844 scoreMAE 5.19 | 387s
+  step 1550/3420 | loss 3.162 (p 2.740 v 0.145 s 0.82) | lr 4.9e-04
+epoch 21/45 | train loss 3.180 | val top1 44.3% ce 2.747 mse 0.1791 scoreMAE 5.61 | 406s
+  step 1600/3420 | loss 3.216 (p 2.750 v 0.169 s 0.85) | lr 4.8e-04
+  step 1650/3420 | loss 3.185 (p 2.739 v 0.159 s 0.83) | lr 4.6e-04
+epoch 22/45 | train loss 3.179 | val top1 46.5% ce 2.749 mse 0.1477 scoreMAE 4.66 | 425s
+  step 1700/3420 | loss 3.157 (p 2.736 v 0.144 s 0.82) | lr 4.4e-04
+epoch 23/45 | train loss 3.160 | val top1 45.3% ce 2.748 mse 0.1721 scoreMAE 5.47 | 444s
+  step 1750/3420 | loss 3.142 (p 2.740 v 0.131 s 0.82) | lr 4.2e-04
+  step 1800/3420 | loss 3.136 (p 2.735 v 0.132 s 0.81) | lr 4.0e-04
+epoch 24/45 | train loss 3.139 | val top1 46.1% ce 2.745 mse 0.1654 scoreMAE 4.89 | 463s
+  step 1850/3420 | loss 3.148 (p 2.731 v 0.143 s 0.81) | lr 3.8e-04
+  step 1900/3420 | loss 3.145 (p 2.733 v 0.139 s 0.81) | lr 3.6e-04
+epoch 25/45 | train loss 3.145 | val top1 47.3% ce 2.742 mse 0.1462 scoreMAE 4.35 | 481s
+  step 1950/3420 | loss 3.127 (p 2.738 v 0.126 s 0.80) | lr 3.4e-04
+epoch 26/45 | train loss 3.124 | val top1 47.4% ce 2.743 mse 0.1292 scoreMAE 4.18 | 500s
+  step 2000/3420 | loss 3.117 (p 2.742 v 0.118 s 0.79) | lr 3.2e-04
+  step 2050/3420 | loss 3.111 (p 2.731 v 0.120 s 0.80) | lr 3.0e-04
+epoch 27/45 | train loss 3.108 | val top1 47.1% ce 2.742 mse 0.1249 scoreMAE 3.79 | 518s
+  step 2100/3420 | loss 3.098 (p 2.732 v 0.112 s 0.79) | lr 2.8e-04
+epoch 28/45 | train loss 3.099 | val top1 47.2% ce 2.741 mse 0.1388 scoreMAE 4.09 | 537s
+  step 2150/3420 | loss 3.083 (p 2.726 v 0.107 s 0.79) | lr 2.7e-04
+  step 2200/3420 | loss 3.090 (p 2.725 v 0.112 s 0.79) | lr 2.5e-04
+epoch 29/45 | train loss 3.089 | val top1 47.7% ce 2.736 mse 0.1143 scoreMAE 3.48 | 555s
+  step 2250/3420 | loss 3.064 (p 2.720 v 0.099 s 0.78) | lr 2.3e-04
+epoch 30/45 | train loss 3.084 | val top1 46.1% ce 2.737 mse 0.1251 scoreMAE 3.70 | 573s
+  step 2300/3420 | loss 3.077 (p 2.729 v 0.101 s 0.78) | lr 2.1e-04
+  step 2350/3420 | loss 3.072 (p 2.723 v 0.103 s 0.78) | lr 2.0e-04
+epoch 31/45 | train loss 3.074 | val top1 46.7% ce 2.736 mse 0.1181 scoreMAE 3.73 | 591s
+  step 2400/3420 | loss 3.076 (p 2.724 v 0.104 s 0.78) | lr 1.8e-04
+epoch 32/45 | train loss 3.077 | val top1 47.1% ce 2.734 mse 0.1117 scoreMAE 3.61 | 610s
+  step 2450/3420 | loss 3.069 (p 2.725 v 0.099 s 0.78) | lr 1.6e-04
+  step 2500/3420 | loss 3.061 (p 2.722 v 0.097 s 0.78) | lr 1.5e-04
+epoch 33/45 | train loss 3.062 | val top1 48.0% ce 2.733 mse 0.1185 scoreMAE 3.54 | 628s
+  step 2550/3420 | loss 3.056 (p 2.720 v 0.096 s 0.77) | lr 1.3e-04
+epoch 34/45 | train loss 3.052 | val top1 47.9% ce 2.731 mse 0.1265 scoreMAE 3.66 | 647s
+  step 2600/3420 | loss 3.059 (p 2.719 v 0.097 s 0.78) | lr 1.2e-04
+  step 2650/3420 | loss 3.048 (p 2.716 v 0.092 s 0.77) | lr 1.1e-04
+epoch 35/45 | train loss 3.048 | val top1 47.1% ce 2.731 mse 0.1138 scoreMAE 3.25 | 666s
+  step 2700/3420 | loss 3.052 (p 2.714 v 0.096 s 0.77) | lr 9.3e-05
+epoch 36/45 | train loss 3.045 | val top1 46.1% ce 2.731 mse 0.1105 scoreMAE 3.30 | 685s
+  step 2750/3420 | loss 3.048 (p 2.723 v 0.090 s 0.76) | lr 8.1e-05
+  step 2800/3420 | loss 3.037 (p 2.718 v 0.085 s 0.77) | lr 7.0e-05
+epoch 37/45 | train loss 3.039 | val top1 46.4% ce 2.730 mse 0.1098 scoreMAE 3.27 | 704s
+  step 2850/3420 | loss 3.040 (p 2.716 v 0.088 s 0.77) | lr 5.9e-05
+epoch 38/45 | train loss 3.035 | val top1 46.9% ce 2.730 mse 0.1131 scoreMAE 3.28 | 723s
+  step 2900/3420 | loss 3.032 (p 2.714 v 0.085 s 0.76) | lr 5.0e-05
+  step 2950/3420 | loss 3.029 (p 2.714 v 0.082 s 0.76) | lr 4.1e-05
+epoch 39/45 | train loss 3.031 | val top1 46.8% ce 2.729 mse 0.1040 scoreMAE 3.16 | 742s
+  step 3000/3420 | loss 3.010 (p 2.712 v 0.073 s 0.76) | lr 3.3e-05
+epoch 40/45 | train loss 3.026 | val top1 47.0% ce 2.729 mse 0.1050 scoreMAE 3.13 | 762s
+  step 3050/3420 | loss 3.017 (p 2.716 v 0.074 s 0.76) | lr 2.5e-05
+  step 3100/3420 | loss 3.021 (p 2.713 v 0.079 s 0.76) | lr 1.9e-05
+epoch 41/45 | train loss 3.023 | val top1 46.7% ce 2.728 mse 0.1052 scoreMAE 3.10 | 781s
+  step 3150/3420 | loss 3.017 (p 2.715 v 0.075 s 0.76) | lr 1.4e-05
+epoch 42/45 | train loss 3.023 | val top1 46.9% ce 2.728 mse 0.1034 scoreMAE 3.02 | 802s
+  step 3200/3420 | loss 3.004 (p 2.705 v 0.073 s 0.76) | lr 9.0e-06
+  step 3250/3420 | loss 3.016 (p 2.712 v 0.076 s 0.76) | lr 5.4e-06
+epoch 43/45 | train loss 3.021 | val top1 47.1% ce 2.728 mse 0.1042 scoreMAE 3.03 | 821s
+  step 3300/3420 | loss 3.021 (p 2.716 v 0.077 s 0.76) | lr 2.7e-06
+epoch 44/45 | train loss 3.021 | val top1 47.0% ce 2.728 mse 0.1045 scoreMAE 3.05 | 841s
+  step 3350/3420 | loss 3.030 (p 2.727 v 0.075 s 0.76) | lr 9.2e-07
+  step 3400/3420 | loss 3.016 (p 2.715 v 0.075 s 0.76) | lr 7.5e-08
+epoch 45/45 | train loss 3.018 | val top1 47.1% ce 2.728 mse 0.1045 scoreMAE 3.05 | 861s

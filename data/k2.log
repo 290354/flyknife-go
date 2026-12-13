@@ -1,0 +1,45 @@
+  game   0 seed=5000 A=B -> B  d=  -14.5  209手
+  game   1 seed=5001 A=W -> A  d=   +9.5  183手
+  game   2 seed=5002 A=B -> B  d=  -19.5  87手
+  game   3 seed=5003 A=W -> A  d=   +3.5  116手
+  game   4 seed=5004 A=B -> B  d=  -12.5  94手
+  game   5 seed=5005 A=W -> A  d=   +2.5  257手
+  game   6 seed=5006 A=B -> A  d=   +0.5  151手
+  game   7 seed=5007 A=W -> B  d=   -8.5  100手
+  game   8 seed=5008 A=B -> B  d=  -17.5  98手
+  game   9 seed=5009 A=W -> A  d=   +7.5  91手
+  game  10 seed=5010 A=B -> B  d=   -8.5  82手
+  game  11 seed=5011 A=W -> A  d=   +1.5  150手
+  game  12 seed=5012 A=B -> A  d=  +10.5  128手
+  game  13 seed=5013 A=W -> A  d=   +2.5  98手
+  game  14 seed=5014 A=B -> A  d=   +4.5  96手
+  game  15 seed=5015 A=W -> A  d=  +15.5  81手
+  game  16 seed=5016 A=B -> B  d=  -29.5  141手
+  game  17 seed=5017 A=W -> A  d=   +9.5  85手
+  game  18 seed=5018 A=B -> B  d=  -27.5  121手
+  game  19 seed=5019 A=W -> A  d=  +18.5  243手
+  game  20 seed=5020 A=B -> B  d=  -15.5  80手
+  game  21 seed=5021 A=W -> B  d=   -6.5  150手
+  game  22 seed=5022 A=B -> A  d=  +10.5  191手
+  game  23 seed=5023 A=W -> A  d=   +5.5  81手
+  game  24 seed=5024 A=B -> B  d=  -15.5  85手
+  game  25 seed=5025 A=W -> A  d=   +1.5  149手
+  game  26 seed=5026 A=B -> A  d=   +8.5  147手
+  game  27 seed=5027 A=W -> A  d=  +30.5  131手
+  game  28 seed=5028 A=B -> B  d=   -5.5  108手
+  game  29 seed=5029 A=W -> A  d=  +39.5  204手
+  game  30 seed=5030 A=B -> A  d=   +4.5  87手
+  game  31 seed=5031 A=W -> A  d=   +1.5  105手
+  game  32 seed=5032 A=B -> B  d=   -5.5  195手
+  game  33 seed=5033 A=W -> B  d=   -8.5  368手
+  game  34 seed=5034 A=B -> A  d=   +6.5  185手
+  game  35 seed=5035 A=W -> A  d=  +12.5  126手
+  game  36 seed=5036 A=B -> B  d=   -8.5  147手
+  game  37 seed=5037 A=W -> A  d=  +17.5  87手
+  game  38 seed=5038 A=B -> B  d=  -10.5  123手
+  game  39 seed=5039 A=W -> A  d=  +21.5  113手
+==============================================================
+A(250 p) vs B(250 p)  n=40
+  平均目差 +0.80  (sd 14.6, se 2.31, t=0.35)
+  A胜 24 : B胜 16 (和 0)   胜率 60.0%
+  -> 不显著 (|t| < 2)，样本不足或差异不存在

@@ -1,0 +1,4 @@
+[12-13 05:32:35] === A 合并 v2（549 局）
+[12-13 05:32:35] 合并已是最新：E:\workbuddy\flyknife-go\data\v2.npz
+[12-13 05:32:35] === B 训练 v2
+[12-13 05:32:35] $ E:\workbuddy\_venv\Scripts\python.exe -m flyknife.nntrain --data E:\workbuddy\flyknife-go\data\v2.npz --out E:\workbuddy\flyknife-go\data\v2_b10c128.pt --epochs 40 --batch 256 --blocks 10 --channels 128 --device cuda --log-every 200

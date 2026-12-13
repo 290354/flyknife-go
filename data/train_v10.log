@@ -1,0 +1,80 @@
+
+===== 12-13 09:45:02  ../_venv/Scripts/python.exe -m flyknife.nntrain --data data/v9_train.npz --out data/nn10_b10c128.pt --epochs 30 --batch 256 --lr 8e-4 --blocks 10 --channels 128 --w-score 0.25
+usage: python.exe -m flyknife.nntrain [-h] --data DATA --out OUT
+                                      [--epochs EPOCHS] [--batch BATCH]
+                                      [--lr LR] [--blocks BLOCKS]
+                                      [--channels CHANNELS] [--device DEVICE]
+                                      [--patience PATIENCE]
+                                      [--log-every LOG_EVERY]
+                                      [--val-frac VAL_FRAC]
+python.exe -m flyknife.nntrain: error: unrecognized arguments: --w-score 0.25
+
+===== 12-13 09:46:10  ../_venv/Scripts/python.exe -m flyknife.nntrain --data data/v9_train.npz --out data/nn10_b10c128.pt --epochs 30 --batch 256 --lr 8e-4 --blocks 10 --channels 128
+数据 16321 样本 -> 训练 15505 / 验证 816
+设备 cuda | 参数量 3.66M
+  step 50/1800 | loss 5.326 (p 3.530 v 0.836 s 2.17) | lr 4.5e-04
+epoch 1/30 | train loss 5.196 | val top1 33.0% ce 3.009 mse 0.8940 scoreMAE 21.50 | 9s
+  step 100/1800 | loss 4.384 (p 2.904 v 0.761 s 1.35) | lr 8.0e-04
+epoch 2/30 | train loss 4.356 | val top1 42.6% ce 2.882 mse 0.7144 scoreMAE 21.46 | 16s
+  step 150/1800 | loss 4.201 (p 2.831 v 0.698 s 1.29) | lr 8.0e-04
+epoch 3/30 | train loss 4.191 | val top1 39.8% ce 2.864 mse 0.6985 scoreMAE 20.23 | 21s
+  step 200/1800 | loss 4.078 (p 2.809 v 0.636 s 1.26) | lr 7.9e-04
+epoch 4/30 | train loss 4.060 | val top1 41.3% ce 2.851 mse 0.6121 scoreMAE 17.17 | 25s
+  step 250/1800 | loss 3.992 (p 2.810 v 0.586 s 1.21) | lr 7.8e-04
+  step 300/1800 | loss 3.935 (p 2.809 v 0.552 s 1.19) | lr 7.7e-04
+epoch 5/30 | train loss 3.935 | val top1 43.1% ce 2.839 mse 0.5045 scoreMAE 16.48 | 28s
+  step 350/1800 | loss 3.848 (p 2.800 v 0.507 s 1.16) | lr 7.6e-04
+epoch 6/30 | train loss 3.836 | val top1 43.7% ce 2.820 mse 0.4770 scoreMAE 14.89 | 32s
+  step 400/1800 | loss 3.721 (p 2.797 v 0.433 s 1.09) | lr 7.4e-04
+epoch 7/30 | train loss 3.726 | val top1 43.5% ce 2.820 mse 0.4286 scoreMAE 13.26 | 35s
+  step 450/1800 | loss 3.679 (p 2.794 v 0.412 s 1.07) | lr 7.2e-04
+epoch 8/30 | train loss 3.644 | val top1 41.5% ce 2.816 mse 0.4503 scoreMAE 12.46 | 38s
+  step 500/1800 | loss 3.580 (p 2.786 v 0.358 s 1.03) | lr 6.9e-04
+epoch 9/30 | train loss 3.551 | val top1 44.4% ce 2.813 mse 0.3114 scoreMAE 9.35 | 42s
+  step 550/1800 | loss 3.410 (p 2.767 v 0.269 s 0.96) | lr 6.7e-04
+  step 600/1800 | loss 3.475 (p 2.774 v 0.304 s 0.98) | lr 6.4e-04
+epoch 10/30 | train loss 3.475 | val top1 44.5% ce 2.805 mse 0.3712 scoreMAE 11.35 | 45s
+  step 650/1800 | loss 3.434 (p 2.771 v 0.283 s 0.96) | lr 6.1e-04
+epoch 11/30 | train loss 3.424 | val top1 47.8% ce 2.795 mse 0.3158 scoreMAE 8.80 | 48s
+  step 700/1800 | loss 3.358 (p 2.765 v 0.243 s 0.92) | lr 5.7e-04
+epoch 12/30 | train loss 3.364 | val top1 44.9% ce 2.802 mse 0.2964 scoreMAE 8.42 | 52s
+  step 750/1800 | loss 3.327 (p 2.765 v 0.224 s 0.91) | lr 5.4e-04
+epoch 13/30 | train loss 3.325 | val top1 46.3% ce 2.791 mse 0.2185 scoreMAE 7.35 | 55s
+  step 800/1800 | loss 3.260 (p 2.754 v 0.192 s 0.87) | lr 5.1e-04
+epoch 14/30 | train loss 3.271 | val top1 45.0% ce 2.788 mse 0.2589 scoreMAE 7.59 | 59s
+  step 850/1800 | loss 3.282 (p 2.761 v 0.202 s 0.87) | lr 4.7e-04
+  step 900/1800 | loss 3.248 (p 2.754 v 0.185 s 0.87) | lr 4.3e-04
+epoch 15/30 | train loss 3.248 | val top1 47.3% ce 2.780 mse 0.2320 scoreMAE 6.89 | 62s
+  step 950/1800 | loss 3.238 (p 2.754 v 0.179 s 0.86) | lr 4.0e-04
+epoch 16/30 | train loss 3.235 | val top1 47.5% ce 2.782 mse 0.2070 scoreMAE 6.02 | 65s
+  step 1000/1800 | loss 3.219 (p 2.751 v 0.170 s 0.85) | lr 3.6e-04
+epoch 17/30 | train loss 3.205 | val top1 46.8% ce 2.774 mse 0.2130 scoreMAE 5.88 | 69s
+  step 1050/1800 | loss 3.187 (p 2.741 v 0.158 s 0.84) | lr 3.2e-04
+epoch 18/30 | train loss 3.177 | val top1 46.4% ce 2.773 mse 0.1840 scoreMAE 5.45 | 72s
+  step 1100/1800 | loss 3.159 (p 2.745 v 0.139 s 0.82) | lr 2.9e-04
+epoch 19/30 | train loss 3.155 | val top1 49.9% ce 2.770 mse 0.1930 scoreMAE 5.30 | 75s
+  step 1150/1800 | loss 3.142 (p 2.736 v 0.135 s 0.81) | lr 2.5e-04
+  step 1200/1800 | loss 3.147 (p 2.741 v 0.135 s 0.82) | lr 2.2e-04
+epoch 20/30 | train loss 3.147 | val top1 49.1% ce 2.770 mse 0.1760 scoreMAE 4.96 | 79s
+  step 1250/1800 | loss 3.127 (p 2.739 v 0.124 s 0.81) | lr 1.9e-04
+epoch 21/30 | train loss 3.129 | val top1 50.1% ce 2.770 mse 0.1785 scoreMAE 4.82 | 82s
+  step 1300/1800 | loss 3.110 (p 2.734 v 0.118 s 0.80) | lr 1.6e-04
+epoch 22/30 | train loss 3.118 | val top1 50.0% ce 2.767 mse 0.1699 scoreMAE 4.69 | 86s
+  step 1350/1800 | loss 3.099 (p 2.733 v 0.112 s 0.79) | lr 1.3e-04
+epoch 23/30 | train loss 3.107 | val top1 49.5% ce 2.765 mse 0.1711 scoreMAE 4.66 | 89s
+  step 1400/1800 | loss 3.096 (p 2.739 v 0.106 s 0.79) | lr 1.0e-04
+epoch 24/30 | train loss 3.092 | val top1 49.5% ce 2.764 mse 0.1707 scoreMAE 4.50 | 92s
+  step 1450/1800 | loss 3.112 (p 2.745 v 0.112 s 0.80) | lr 8.0e-05
+  step 1500/1800 | loss 3.080 (p 2.733 v 0.100 s 0.79) | lr 5.9e-05
+epoch 25/30 | train loss 3.080 | val top1 51.1% ce 2.762 mse 0.1650 scoreMAE 4.52 | 96s
+  step 1550/1800 | loss 3.078 (p 2.730 v 0.101 s 0.79) | lr 4.1e-05
+epoch 26/30 | train loss 3.080 | val top1 50.1% ce 2.762 mse 0.1564 scoreMAE 4.41 | 99s
+  step 1600/1800 | loss 3.072 (p 2.733 v 0.096 s 0.78) | lr 2.7e-05
+epoch 27/30 | train loss 3.066 | val top1 50.0% ce 2.762 mse 0.1616 scoreMAE 4.38 | 102s
+  step 1650/1800 | loss 3.058 (p 2.729 v 0.090 s 0.78) | lr 1.5e-05
+epoch 28/30 | train loss 3.063 | val top1 50.0% ce 2.762 mse 0.1620 scoreMAE 4.36 | 106s
+  step 1700/1800 | loss 3.061 (p 2.723 v 0.095 s 0.78) | lr 6.7e-06
+epoch 29/30 | train loss 3.059 | val top1 50.6% ce 2.762 mse 0.1604 scoreMAE 4.38 | 109s
+  step 1750/1800 | loss 3.049 (p 2.722 v 0.089 s 0.77) | lr 1.7e-06
+  step 1800/1800 | loss 3.057 (p 2.729 v 0.089 s 0.78) | lr 0.0e+00
+epoch 30/30 | train loss 3.057 | val top1 50.0% ce 2.762 mse 0.1600 scoreMAE 4.38 | 113s
